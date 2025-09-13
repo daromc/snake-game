@@ -1,0 +1,82 @@
+:root {
+  --myrtle-green: #587b7f;
+  --eerie-black: #1e2019;
+  --black-olive: #394032;
+  --olivine: #8dab7f;
+  --mindaro: #cfee9e;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--eerie-black);
+  font-family: 'Courier New', monospace;
+  color: var(--mindaro);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  text-align: center;
+  background: linear-gradient(135deg, var(--eerie-black), var(--black-olive), var(--myrtle-green));
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 20px var(--olivine);
+}
+
+h1 {
+  color: var(--mindaro);
+  text-shadow: 0 0 10px var(--mindaro);
+  margin-bottom: 10px;
+}
+
+.score-board {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 10px;
+  font-size: 18px;
+  color: var(--myrtle-green);
+  text-shadow: 0 0 5px var(--myrtle-green);
+}
+
+#gameCanvas {
+  border: 2px solid var(--olivine);
+  background: var(--black-olive);
+  display: block;
+  margin: 0 auto 10px;
+}
+
+#restartBtn {
+  background: linear-gradient(45deg, var(--myrtle-green), var(--olivine));
+  color: var(--eerie-black);
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 10px;
+  box-shadow: 0 0 10px var(--myrtle-green);
+  transition: box-shadow 0.3s;
+}
+
+#restartBtn:hover {
+  box-shadow: 0 0 20px var(--olivine);
+}
+
+p {
+  color: var(--mindaro);
+  font-size: 14px;
+}
+
+@media (max-width: 500px) {
+  #gameCanvas {
+    width: 300px;
+    height: 300px;
+  }
+  .score-board {
+    flex-direction: column;
+    gap: 5px;
+  }
+}
